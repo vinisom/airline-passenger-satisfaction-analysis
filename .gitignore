@@ -1,0 +1,22 @@
+# Arquivos de dados
+DATA/RAW/*.csv
+DATA/PROCESSED/*.csv
+
+# Banco de dados SQLite
+DATABASE/*.db
+DATABASE/*.db-*
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Configurações locais
+.vscode/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
