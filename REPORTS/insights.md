@@ -49,3 +49,34 @@ Para futuras coletas de dados, recomenda-se separar as categorias de passageiros
 ### Conclusão
 
 A distribuição da satisfação representa um ponto de atenção para a companhia aérea. Novas análises serão necessárias para identificar oportunidades de melhoria na experiência dos passageiros e apoiar a tomada de decisão.
+
+## Demanda 002 — Insights sobre satisfação por classe
+
+### Principais descobertas
+
+- A classe Business apresenta o maior índice de satisfação, com 69,44%.
+- A classe Eco apresenta o menor índice de satisfação, com 18,77%.
+- A classe Eco Plus apresenta uma taxa de satisfação de 24,64%.
+- A classe Eco concentra 47.366 passageiros neutros ou insatisfeitos, representando 81,23% dos passageiros dessa classe.
+
+### Recomendação de negócio
+
+Priorizar a investigação da experiência dos passageiros da classe Eco, considerando seu baixo índice de satisfação e a elevada quantidade absoluta de passageiros neutros ou insatisfeitos.
+
+### Hipóteses para futuras investigações
+
+- Conforto dos assentos.
+- Qualidade do serviço de bordo.
+- Atrasos dos voos.
+- Limpeza da aeronave.
+- Distância percorrida.
+
+### Limitações da análise
+
+A categoria neutral or dissatisfied reúne passageiros neutros e insatisfeitos, impossibilitando a identificação isolada de cada grupo.
+
+Os resultados não permitem estabelecer relações de causalidade entre a classe de viagem e a satisfação dos passageiros.
+
+### Próximas investigações
+
+Analisar possíveis associações entre os indicadores operacionais, a qualidade dos serviços e a satisfação dos passageiros.
