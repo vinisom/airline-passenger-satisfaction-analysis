@@ -1,12 +1,11 @@
-
 # Insights e Recomendações de Negócio
 
 ## Demanda 001 — Satisfação dos passageiros
 
 ### Principais insights
 
-- Apenas 43,45% dos passageiros estão classificados como satisfeitos.
-- A categoria de passageiros neutros ou insatisfeitos representa 56,55% dos registros.
+- Apenas 43,45% dos passageiros estão classificados como satisfeitos, correspondendo a 56.428 registros.
+- A categoria de passageiros neutros ou insatisfeitos representa 56,55% da base, correspondendo a 73.452 registros.
 - Existe uma diferença de 13,10 pontos percentuais entre as duas categorias.
 - A quantidade de passageiros neutros ou insatisfeitos supera a de satisfeitos em 17.024 registros.
 
@@ -21,62 +20,141 @@ Caso esse cenário persista, a companhia aérea poderá enfrentar:
 
 Esses impactos representam hipóteses de negócio e não consequências comprovadas pela análise atual.
 
+### Recomendações de negócio
+
+- Aprofundar a análise das variáveis relacionadas à experiência dos passageiros.
+- Identificar possíveis fatores associados à satisfação dos clientes.
+- Separar as categorias de passageiros neutros e insatisfeitos em futuras coletas de dados, permitindo uma análise mais precisa.
+
 ### Limitações da análise
 
-A variável satisfaction apresenta duas categorias:
+A variável `satisfaction` apresenta duas categorias:
 
-- satisfied
-- neutral or dissatisfied
+- `satisfied`
+- `neutral or dissatisfied`
 
 A segunda categoria reúne passageiros neutros e insatisfeitos, impossibilitando identificar separadamente a quantidade de passageiros efetivamente insatisfeitos.
 
-A análise inicial também não permite determinar as causas da satisfação ou insatisfação dos passageiros.
+A análise descritiva também não permite determinar as causas da satisfação ou insatisfação dos passageiros.
 
 ### Próximas investigações
 
-- Analisar a satisfação de acordo com a distância dos voos.
 - Comparar a satisfação entre as classes de viagem.
-- Investigar a relação entre atrasos e satisfação.
-- Analisar a qualidade dos serviços oferecidos.
+- Investigar a associação entre atrasos e satisfação.
+- Analisar a satisfação de acordo com a distância dos voos.
+- Investigar a qualidade dos serviços oferecidos.
 - Identificar diferenças de satisfação entre perfis de clientes.
-
-### Recomendações
-
-Recomenda-se aprofundar a análise das variáveis relacionadas à experiência dos passageiros, buscando identificar fatores associados à satisfação.
-
-Para futuras coletas de dados, recomenda-se separar as categorias de passageiros neutros e insatisfeitos, permitindo uma análise mais precisa.
 
 ### Conclusão
 
-A distribuição da satisfação representa um ponto de atenção para a companhia aérea. Novas análises serão necessárias para identificar oportunidades de melhoria na experiência dos passageiros e apoiar a tomada de decisão.
+A distribuição da satisfação representa um ponto de atenção para a companhia aérea. Investigações complementares são necessárias para identificar oportunidades de melhoria na experiência dos passageiros e apoiar a tomada de decisão.
 
-## Demanda 002 — Insights sobre satisfação por classe
+---
 
-### Principais descobertas
+## Demanda 002 — Satisfação por classe de viagem
 
-- A classe Business apresenta o maior índice de satisfação, com 69,44%.
-- A classe Eco apresenta o menor índice de satisfação, com 18,77%.
-- A classe Eco Plus apresenta uma taxa de satisfação de 24,64%.
+### Principais insights
+
+- A classe Business apresenta o maior percentual de satisfação, com 69,44%.
+- A classe Eco apresenta o menor percentual de satisfação, com 18,77%.
+- A classe Eco Plus apresenta um percentual de satisfação de 24,64%.
+- Existe uma diferença de 50,67 pontos percentuais entre os percentuais de satisfação das classes Business e Eco.
 - A classe Eco concentra 47.366 passageiros neutros ou insatisfeitos, representando 81,23% dos passageiros dessa classe.
 
-### Recomendação de negócio
+### Impactos potenciais para o negócio
 
-Priorizar a investigação da experiência dos passageiros da classe Eco, considerando seu baixo índice de satisfação e a elevada quantidade absoluta de passageiros neutros ou insatisfeitos.
+As diferenças observadas entre as classes podem indicar oportunidades de melhoria na experiência dos passageiros, especialmente na classe econômica.
 
-### Hipóteses para futuras investigações
+Possíveis consequências a serem investigadas incluem:
+
+- Dificuldades na retenção de passageiros da classe Eco.
+- Redução da fidelidade dos clientes.
+- Diferenças na percepção da qualidade dos serviços entre as classes.
+
+Essas possibilidades representam hipóteses que ainda precisam ser validadas.
+
+### Recomendações de negócio
+
+- Priorizar a investigação da experiência dos passageiros da classe Eco, considerando seu menor percentual de satisfação e a elevada quantidade absoluta de passageiros neutros ou insatisfeitos.
+- Comparar as avaliações dos serviços oferecidos nas diferentes classes.
+- Investigar quais características da experiência dos passageiros estão associadas às diferenças observadas.
+
+### Limitações da análise
+
+- A categoria `neutral or dissatisfied` não permite distinguir passageiros neutros de insatisfeitos.
+- Os resultados não permitem estabelecer relações de causalidade entre a classe de viagem e a satisfação dos passageiros.
+- Outras características dos passageiros e dos voos podem estar associadas às diferenças observadas.
+
+### Próximas investigações
 
 - Conforto dos assentos.
 - Qualidade do serviço de bordo.
 - Atrasos dos voos.
 - Limpeza da aeronave.
 - Distância percorrida.
+- Qualidade da alimentação e das bebidas.
+
+### Conclusão
+
+A análise identificou diferenças expressivas nos percentuais de satisfação entre as classes de viagem.
+
+A classe Eco representa uma prioridade para investigações complementares, tanto pelo percentual de passageiros neutros ou insatisfeitos quanto pela quantidade absoluta de registros nessa categoria.
+
+---
+
+## Demanda 003 — Associação entre atrasos e satisfação
+
+### Principais insights
+
+- Passageiros sem atraso apresentam o maior percentual de satisfação entre as categorias com informação de atraso disponível, com 47,41%.
+- Passageiros com atrasos leves apresentam um percentual de satisfação de 41,19%.
+- Passageiros com atrasos críticos apresentam o menor percentual de satisfação, com 35,57%.
+- Existe uma diferença de 11,84 pontos percentuais entre os passageiros sem atraso e aqueles com atrasos críticos.
+- A partir dos atrasos moderados, os percentuais de satisfação apresentam pouca variação, permanecendo entre 35,57% e 36,05%.
+- Mesmo entre os passageiros sem atraso, 52,59% estão classificados como neutros ou insatisfeitos, correspondendo a 38.263 registros.
+- A categoria de atraso crítico apresenta a maior proporção de passageiros neutros ou insatisfeitos, enquanto a categoria sem atraso apresenta a maior quantidade absoluta.
+
+### Impactos potenciais para o negócio
+
+Os resultados indicam uma associação entre os atrasos de chegada e a satisfação dos passageiros.
+
+Entretanto, a pontualidade não explica isoladamente toda a distribuição da satisfação observada.
+
+Investimentos direcionados exclusivamente à redução dos atrasos podem não ser suficientes para solucionar todos os problemas relacionados à experiência dos passageiros.
+
+Essa possibilidade deverá ser investigada em análises complementares.
+
+### Recomendações de negócio
+
+- Monitorar os indicadores de satisfação por categoria de atraso.
+- Investigar oportunidades de melhoria na pontualidade dos voos.
+- Priorizar uma investigação complementar dos passageiros sem atraso, considerando os 38.263 registros classificados como neutros ou insatisfeitos.
+- Investigar outros fatores relacionados à experiência dos passageiros antes de direcionar investimentos exclusivamente à pontualidade.
 
 ### Limitações da análise
 
-A categoria neutral or dissatisfied reúne passageiros neutros e insatisfeitos, impossibilitando a identificação isolada de cada grupo.
-
-Os resultados não permitem estabelecer relações de causalidade entre a classe de viagem e a satisfação dos passageiros.
+- A associação entre atrasos e satisfação não comprova causalidade.
+- A categoria `neutral or dissatisfied` não permite distinguir passageiros neutros de insatisfeitos.
+- Os 393 registros com informações de atraso ausentes foram preservados em uma categoria separada.
+- Os intervalos de atraso foram definidos para fins analíticos e não representam uma classificação oficial do setor aéreo.
+- Outras variáveis podem estar associadas à satisfação dos passageiros.
+- A análise não controla simultaneamente outros fatores, como classe de viagem, distância e qualidade dos serviços.
 
 ### Próximas investigações
 
-Analisar possíveis associações entre os indicadores operacionais, a qualidade dos serviços e a satisfação dos passageiros.
+- Associação entre conforto dos assentos e satisfação.
+- Qualidade do serviço de bordo.
+- Qualidade do serviço de bagagens.
+- Limpeza da aeronave.
+- Qualidade da alimentação e das bebidas.
+- Qualidade do serviço de Wi-Fi.
+- Associação entre atrasos, classe de viagem e satisfação.
+- Diferenças de satisfação entre passageiros de voos de curta e longa distância.
+
+### Conclusão
+
+A análise identificou uma tendência geral de redução do percentual de satisfação conforme a gravidade dos atrasos aumenta, seguida de uma relativa estabilidade a partir dos atrasos moderados.
+
+Entretanto, a elevada quantidade de passageiros neutros ou insatisfeitos entre aqueles que não tiveram atrasos reforça a necessidade de investigar outras características da experiência dos clientes.
+
+Os resultados fornecem uma base para futuras investigações e para o planejamento de possíveis melhorias operacionais e de serviços.

@@ -23,8 +23,6 @@ O projeto simula a rotina de um Analista de Dados em uma companhia aérea, desde
 - Pandas
 - SQL
 - SQLite
-- Visual Studio Code
-- Git e GitHub
 
 ## Sobre o dataset
 
