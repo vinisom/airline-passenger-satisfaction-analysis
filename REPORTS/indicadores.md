@@ -266,3 +266,86 @@ Foram utilizadas três CTEs:
 ### Script SQL
 
 [05_analise_conforto_assentos.sql](../SQL/05_analise_conforto_assentos.sql)
+
+## Demanda 005 — Fidelização e satisfação dos passageiros
+
+### Objetivo
+
+Analisar a satisfação dos passageiros considerando o tipo de cliente e a finalidade da viagem, identificando diferenças entre os quatro perfis de passageiros.
+
+### Indicadores desenvolvidos
+
+- Total de passageiros por perfil.
+- Total de passageiros satisfeitos.
+- Total de passageiros neutros ou insatisfeitos.
+- Percentual de passageiros satisfeitos.
+- Percentual de passageiros neutros ou insatisfeitos.
+- Idade média, mínima e máxima.
+- Distância média, mínima e máxima dos voos.
+- Identificação dos perfis com idade média superior a 40 anos.
+
+### Metodologia
+
+Os passageiros foram segmentados utilizando as variáveis `customer_type` e `type_of_travel`.
+
+Foram utilizadas CTEs e agregações condicionais para calcular os indicadores de satisfação, além de funções de estatística descritiva para caracterizar os perfis.
+
+### Recursos SQL utilizados
+
+- DISTINCT
+- COUNT()
+- CASE WHEN
+- GROUP BY
+- CTEs
+- ROUND()
+- AVG()
+- MIN()
+- MAX()
+- HAVING
+- SUM()
+
+### Validação dos indicadores
+
+Foram desenvolvidas consultas para verificar:
+
+- A correspondência entre os totais segmentados e o total geral de 129.880 passageiros.
+- A correspondência com os totais gerais de satisfação.
+- A soma dos percentuais de satisfação dentro de cada perfil.
+
+A conferência dos resultados numéricos permanece pendente.
+
+### Análise descritiva — Perfis com idade média superior a 40 anos
+
+A função HAVING foi utilizada para identificar os perfis de passageiros com idade média superior a 40 anos.
+
+| Indicador | Resultado |
+|---|---:|
+| Tipo de cliente | Loyal Customer |
+| Tipo de viagem | Business travel |
+| Idade média | 43,31 anos |
+| Idade mínima | 7 anos |
+| Idade máxima | 85 anos |
+| Distância média | 1.602,15 |
+| Distância mínima | 31 |
+| Distância máxima | 4.983 |
+
+Dos quatro perfis analisados, somente os clientes fiéis em viagens corporativas atenderam ao critério estabelecido.
+
+### Estatística descritiva por perfil de passageiro
+
+| Tipo de cliente | Tipo de viagem | Idade média | Idade mínima | Idade máxima | Distância média | Distância mínima | Distância máxima |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Loyal Customer | Business travel | 43,31 | 7 | 85 | 1.602,15 | 31 | 4.983 |
+| Loyal Customer | Personal Travel | 38,41 | 7 | 70 | 792,58 | 31 | 4.983 |
+| disloyal Customer | Business travel | 30,27 | 7 | 85 | 713,13 | 31 | 4.963 |
+| disloyal Customer | Personal Travel | 39,80 | 7 | 70 | 829,16 | 89 | 2.704 |
+
+Os indicadores foram calculados utilizando as funções AVG(), MIN(), MAX() e ROUND(), com agrupamento por tipo de cliente e finalidade da viagem.
+
+A análise permitiu caracterizar os quatro perfis de passageiros considerando idade e distância dos voos.
+
+A unidade de medida da distância não foi confirmada na documentação do dataset.
+
+### Script SQL
+
+`SQL/06_analise_fidelizacao_passageiros.sql`

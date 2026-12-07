@@ -233,3 +233,65 @@ na chegada.
 Passageiros que atribuíram notas 4 e 5 apresentaram
 percentuais de satisfação consideravelmente superiores
 aos passageiros que atribuíram notas 1, 2 e 3.
+
+## Demanda 005 — Fidelização e satisfação dos passageiros
+
+### Insight 01 — Clientes fiéis em viagens corporativas apresentam maior satisfação
+
+Os clientes fiéis que realizam viagens corporativas apresentam o maior percentual de satisfação entre os quatro perfis analisados, atingindo 70,62%.
+
+Esse segmento também representa o maior volume de passageiros da base, com 66.114 registros.
+
+### Insight 02 — Baixa satisfação entre clientes fiéis em viagens pessoais
+
+Apesar da fidelização, os passageiros desse perfil apresentam apenas 10,10% de satisfação, enquanto 89,90% estão classificados como neutros ou insatisfeitos.
+
+Esse segmento representa uma oportunidade de investigação e melhoria da experiência do passageiro.
+
+### Insight 03 — Diferenças de satisfação nas viagens corporativas
+
+Entre os passageiros que realizam viagens corporativas, os clientes fiéis apresentam 70,62% de satisfação, enquanto os clientes não fiéis apresentam 24,04%.
+
+A diferença corresponde a 46,58 pontos percentuais, indicando uma associação entre o tipo de cliente e a satisfação nesse segmento.
+
+### Insight 04 — A fidelização isoladamente não garante satisfação
+
+Os resultados demonstram que a satisfação varia conforme a combinação entre o tipo de cliente e a finalidade da viagem.
+
+Portanto, analisar a fidelização isoladamente pode ocultar diferenças relevantes entre os perfis de passageiros.
+
+### Insight 05 — Características dos clientes fiéis em viagens corporativas
+
+Os clientes fiéis em viagens corporativas representam o único perfil com idade média superior a 40 anos, apresentando uma média de 43,31 anos.
+
+Esse segmento também concentra:
+
+- 66.114 passageiros.
+- 70,62% de satisfação.
+- Distância média de voo de 1.602,15.
+
+Esses indicadores contribuem para a caracterização do segmento com maior satisfação e volume de passageiros da base.
+
+Entretanto, não é possível afirmar que a idade ou a distância percorrida sejam responsáveis pelo maior percentual de satisfação.
+
+### Insight 06 — Diferenças nas características dos perfis de passageiros
+
+Os clientes fiéis em viagens corporativas apresentam a maior idade média (43,31 anos) e a maior distância média de voo (1.602,15) entre os quatro perfis analisados.
+
+Em contrapartida, os clientes não fiéis em viagens corporativas apresentam a menor idade média (30,27 anos) e a menor distância média de voo (713,13).
+
+Essas diferenças demonstram a importância da segmentação dos passageiros para compreender as características de cada público.
+
+Os resultados são descritivos e não permitem concluir que a idade ou a distância dos voos determinem a fidelização ou a satisfação dos passageiros.
+
+### Limitações da análise
+
+O segmento de clientes não fiéis em viagens pessoais possui apenas 201 registros, apresentando um volume consideravelmente inferior aos demais grupos.
+
+Os resultados representam associações descritivas e não permitem estabelecer relações de causalidade.
+
+### Recomendações de negócio
+
+- Investigar os fatores associados à baixa satisfação dos clientes fiéis em viagens pessoais.
+- Identificar características positivas da experiência dos clientes fiéis em viagens corporativas.
+- Desenvolver estratégias de melhoria segmentadas por tipo de cliente e finalidade da viagem.
