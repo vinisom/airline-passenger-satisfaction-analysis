@@ -158,3 +158,78 @@ A análise identificou uma tendência geral de redução do percentual de satisf
 Entretanto, a elevada quantidade de passageiros neutros ou insatisfeitos entre aqueles que não tiveram atrasos reforça a necessidade de investigar outras características da experiência dos clientes.
 
 Os resultados fornecem uma base para futuras investigações e para o planejamento de possíveis melhorias operacionais e de serviços.
+
+
+---
+
+## Demanda 004 — Conforto dos assentos e satisfação
+
+### Contexto
+
+A análise busca identificar a associação entre o conforto
+dos assentos e a satisfação dos passageiros, considerando
+apenas aqueles que não apresentaram atraso na chegada.
+
+### Principais insights
+
+#### 1. Maior satisfação entre passageiros com notas elevadas
+
+Os passageiros que atribuíram nota 5 ao conforto dos assentos
+apresentaram o maior percentual de satisfação, com 67,43%,
+seguidos pelos passageiros que atribuíram nota 4, com 59,25%.
+
+#### 2. Predominância de passageiros neutros ou insatisfeitos
+nas notas inferiores
+
+As notas 1, 2 e 3 apresentaram percentuais superiores a 70%
+de passageiros neutros ou insatisfeitos.
+
+A nota 3 apresentou o maior percentual dessa categoria,
+com 74,53%.
+
+#### 3. Diferença significativa entre as notas 3 e 4
+
+A satisfação passou de 25,47% na nota 3 para 59,25%
+na nota 4, representando uma diferença de 33,78 pontos
+percentuais.
+
+Essa diferença indica uma associação relevante entre
+avaliações mais elevadas de conforto e satisfação.
+
+#### 4. Ausência de atraso não garante satisfação
+
+Dos 72.753 passageiros sem atraso na chegada, 38.263
+foram classificados como neutros ou insatisfeitos,
+representando 52,59% do recorte analisado.
+
+Esse resultado indica que a pontualidade, isoladamente,
+não garante a satisfação dos passageiros.
+
+### Recomendações de negócio
+
+- Investigar os fatores relacionados às avaliações
+  inferiores de conforto dos assentos.
+- Analisar o conforto dos assentos por classe de viagem.
+- Investigar outros serviços associados à satisfação.
+- Avaliar possíveis oportunidades de melhoria na
+  experiência dos passageiros.
+
+### Limitações da análise
+
+- Os resultados demonstram associação, não causalidade.
+- A análise considera apenas passageiros sem atraso
+  na chegada.
+- A categoria neutral or dissatisfied reúne passageiros
+  neutros e insatisfeitos.
+- Outros fatores, como classe de viagem e serviços de bordo,
+  podem estar associados aos resultados.
+
+### Conclusão
+
+O conforto dos assentos apresenta associação com a
+satisfação dos passageiros, mesmo na ausência de atrasos
+na chegada.
+
+Passageiros que atribuíram notas 4 e 5 apresentaram
+percentuais de satisfação consideravelmente superiores
+aos passageiros que atribuíram notas 1, 2 e 3.

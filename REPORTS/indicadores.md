@@ -191,3 +191,78 @@ Essa decisão mantém a integridade da base analisada e evita a exclusão desnec
 ### Consulta SQL
 
 Arquivo: `SQL/04_analise_atrasos_satisfacao.sql`
+
+
+---
+
+## Demanda 004 — Satisfação por conforto dos assentos
+
+### Objetivo
+
+Analisar a distribuição da satisfação dos passageiros de acordo
+com a nota de conforto dos assentos, considerando exclusivamente
+passageiros sem atraso na chegada.
+
+### Critérios da análise
+
+- Passageiros com `arrival_delay_in_minutes = 0`.
+- Agrupamento pela coluna `seat_comfort`.
+- Segmentação pela coluna `satisfaction`.
+- Cálculo da frequência absoluta e relativa percentual.
+
+### Indicadores gerais
+
+| Indicador | Resultado |
+|---|---:|
+| Total de passageiros da base | 129.880 |
+| Passageiros analisados | 72.753 |
+| Notas de conforto no recorte | 5 |
+| Categorias de satisfação | 2 |
+| Valores nulos em seat_comfort na base | 0 |
+
+### Distribuição da satisfação por conforto
+
+| Nota de conforto | Total de passageiros | Satisfeitos | Neutros ou insatisfeitos | % Satisfeitos | % Neutros ou insatisfeitos |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 8.281 | 2.235 | 6.046 | 26,99% | 73,01% |
+| 2 | 9.910 | 2.620 | 7.290 | 26,44% | 73,56% |
+| 3 | 12.601 | 3.210 | 9.391 | 25,47% | 74,53% |
+| 4 | 22.839 | 13.531 | 9.308 | 59,25% | 40,75% |
+| 5 | 19.122 | 12.894 | 6.228 | 67,43% | 32,57% |
+| Total | 72.753 | 34.490 | 38.263 | 47,41% | 52,59% |
+
+### Metodologia SQL
+
+Foram utilizadas três CTEs:
+
+- `total_por_conforto`: quantidade de passageiros por nota.
+- `satisfacao_por_conforto`: quantidade de passageiros por nota
+  e categoria de satisfação.
+- `percentual_por_conforto`: consolidação dos resultados
+  e cálculo dos percentuais.
+
+### Validação dos resultados
+
+- Ausência de valores nulos em `seat_comfort`.
+- Soma dos percentuais igual a 100% em cada nota.
+- Correspondência entre as contagens agrupadas e o total
+  de passageiros sem atraso.
+- A nota 0, presente na base original, não aparece no
+  recorte analisado.
+
+### Recursos SQL utilizados
+
+- SELECT DISTINCT
+- WHERE
+- IS NULL
+- COUNT()
+- GROUP BY
+- CTE (WITH)
+- INNER JOIN
+- ROUND()
+- SUM()
+- ORDER BY
+
+### Script SQL
+
+[05_analise_conforto_assentos.sql](../SQL/05_analise_conforto_assentos.sql)
