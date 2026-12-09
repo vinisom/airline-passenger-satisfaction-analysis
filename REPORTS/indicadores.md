@@ -349,3 +349,81 @@ A unidade de medida da distância não foi confirmada na documentação do datas
 ### Script SQL
 
 `SQL/06_analise_fidelizacao_passageiros.sql`
+
+
+## Demanda 006 — Análise do Wi-Fi e satisfação dos passageiros
+
+### Objetivo
+
+Avaliar o serviço de Wi-Fi durante os voos, comparar as avaliações entre as classes e investigar sua relação com a satisfação geral dos passageiros.
+
+### Qualidade dos dados
+
+| Indicador | Resultado |
+|---|---:|
+| Total de passageiros | 129.880 |
+| Valores nulos | 0 |
+| Notas iguais a zero | 3.916 |
+| Percentual de notas zero | 3,02% |
+| Avaliações de 1 a 5 | 125.964 |
+
+### Avaliação média do Wi-Fi
+
+| Indicador | Resultado |
+|---|---:|
+| Média desconsiderando notas zero | 2,81 |
+| Menor nota após filtragem | 1 |
+| Maior nota após filtragem | 5 |
+
+### Avaliação média por classe
+
+| Classe | Passageiros | Média Wi-Fi |
+|---|---:|---:|
+| Business | 59.670 | 2,89 |
+| Eco Plus | 9.154 | 2,83 |
+| Eco | 57.140 | 2,73 |
+
+Foram desconsideradas as notas zero nesta comparação.
+
+### Classificação das avaliações
+
+| Nota | Categoria |
+|---|---|
+| 0 | Avaliação não classificada |
+| 1 e 2 | Ruim |
+| 3 | Regular |
+| 4 e 5 | Bom |
+
+### Satisfação por categoria de Wi-Fi
+
+| Categoria | Total | Satisfeitos | Neutros ou insatisfeitos | % Satisfeitos | % Neutros ou insatisfeitos |
+|---|---:|---:|---:|---:|---:|
+| Ruim | 54.648 | 15.318 | 39.330 | 28,03% | 71,97% |
+| Bom | 39.131 | 29.099 | 10.032 | 74,36% | 25,64% |
+| Regular | 32.185 | 8.105 | 24.080 | 25,18% | 74,82% |
+| Avaliação não classificada | 3.916 | 3.906 | 10 | 99,74% | 0,26% |
+
+### Classes abaixo da média geral
+
+| Classe | Média Wi-Fi | Média geral |
+|---|---:|---:|
+| Eco | 2,73 | 2,81 |
+
+A identificação foi realizada dinamicamente por meio de uma subquery associada à cláusula HAVING.
+
+### Validação dos indicadores
+
+- Total de registros preservados: 129.880.
+- Soma das contagens de satisfação consistente em todas as categorias.
+- Soma dos percentuais igual a 100% em cada categoria.
+- Nenhuma divergência identificada nas verificações realizadas.
+
+### Limitações metodológicas
+
+O significado da nota zero não foi confirmado na documentação do dataset. Esses registros foram preservados e analisados separadamente.
+
+As categorias Ruim, Regular e Bom representam uma classificação analítica proposta para este projeto.
+
+### Arquivo SQL
+
+`SQL/07_analise_wifi_satisfacao.sql`

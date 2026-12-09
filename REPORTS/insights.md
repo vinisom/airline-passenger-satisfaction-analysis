@@ -295,3 +295,57 @@ Os resultados representam associações descritivas e não permitem estabelecer 
 - Investigar os fatores associados à baixa satisfação dos clientes fiéis em viagens pessoais.
 - Identificar características positivas da experiência dos clientes fiéis em viagens corporativas.
 - Desenvolver estratégias de melhoria segmentadas por tipo de cliente e finalidade da viagem.
+
+
+## Demanda 006 — Insights sobre Wi-Fi e satisfação dos passageiros
+
+### Insight 01 — Avaliação geral do Wi-Fi
+
+A avaliação média do serviço de Wi-Fi foi de 2,81 em uma escala de 1 a 5, desconsiderando as notas zero.
+
+O resultado indica uma oportunidade de investigação e melhoria do serviço.
+
+### Insight 02 — Diferenças entre as classes
+
+A classe Business apresentou a maior avaliação média do Wi-Fi (2,89), seguida pela Eco Plus (2,83) e pela Eco (2,73).
+
+A classe Eco foi a única identificada abaixo da média geral da companhia.
+
+### Insight 03 — Avaliações negativas do Wi-Fi
+
+A categoria Ruim apresentou a maior quantidade de passageiros, totalizando 54.648 registros.
+
+Esse grupo representa aproximadamente 42,08% da base completa.
+
+### Insight 04 — Wi-Fi e satisfação geral
+
+Os passageiros que classificaram o Wi-Fi como Bom apresentaram um percentual de satisfação geral de 74,36%.
+
+Entre os passageiros que classificaram o serviço como Ruim, o percentual de satisfação foi de 28,03%.
+
+A diferença observada foi de 46,33 pontos percentuais, indicando uma associação entre a avaliação do Wi-Fi e a satisfação geral.
+
+### Insight 05 — Avaliações regulares
+
+A categoria Regular apresentou um percentual de satisfação de 25,18%, inferior aos 28,03% registrados na categoria Ruim.
+
+Esse comportamento demonstra que a satisfação geral não aumenta necessariamente de maneira progressiva entre todas as categorias de avaliação do Wi-Fi.
+
+Outras características dos passageiros e dos serviços oferecidos podem estar associadas a esse resultado.
+
+### Insight 06 — Comportamento das notas zero
+
+Dos 3.916 passageiros com avaliações iguais a zero, 3.906 estavam satisfeitos, representando 99,74% desse grupo.
+
+Esse comportamento merece investigação adicional, pois o significado da nota zero ainda não foi confirmado.
+
+### Recomendações
+
+- Investigar a qualidade do Wi-Fi na classe Eco.
+- Avaliar possíveis melhorias no serviço de conectividade.
+- Investigar o significado das avaliações iguais a zero.
+- Analisar conjuntamente outros serviços e características dos passageiros.
+
+### Limitações da análise
+
+Os resultados demonstram associações descritivas entre as avaliações do Wi-Fi e a satisfação geral, não permitindo estabelecer relações de causa e efeito.
