@@ -427,3 +427,38 @@ As categorias Ruim, Regular e Bom representam uma classificação analítica pro
 ### Arquivo SQL
 
 `SQL/07_analise_wifi_satisfacao.sql`
+
+## Demanda 007 — Ranking dos serviços da companhia aérea
+
+**Objetivo:** identificar os três serviços mais bem avaliados e os três serviços com as menores médias de avaliação.
+
+**Base analisada:** 129.880 registros de passageiros e 10 serviços.
+
+### TOP 3 — Melhores serviços
+
+| Posição | Serviço | Média |
+|---|---|---:|
+| 1 | Serviço durante o voo | 3,64 |
+| 2 | Gestão de bagagens | 3,63 |
+| 3 | Conforto dos assentos | 3,44 |
+
+### TOP 3 — Piores serviços
+
+| Posição | Serviço | Média |
+|---|---|---:|
+| 1 | Wi-Fi a bordo | 2,73 |
+| 2 | Alimentação e bebidas | 3,20 |
+| 3 | Limpeza | 3,29 |
+
+### Metodologia
+
+- Cálculo das médias utilizando AVG().
+- Transformação dos resultados em linhas utilizando UNION ALL.
+- Organização das consultas utilizando CTEs.
+- Construção dos rankings utilizando ROW_NUMBER().
+- Critérios de desempate pelo nome do serviço.
+- Arredondamento das médias somente na apresentação final.
+- Manutenção das avaliações iguais a zero no ranking principal, devido à ausência de confirmação sobre seu significado.
+
+**Arquivo SQL:** SQL/08_ranking_servicos.sql
+

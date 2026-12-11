@@ -349,3 +349,34 @@ Esse comportamento merece investigação adicional, pois o significado da nota z
 ### Limitações da análise
 
 Os resultados demonstram associações descritivas entre as avaliações do Wi-Fi e a satisfação geral, não permitindo estabelecer relações de causa e efeito.
+
+## Demanda 007 — Insights sobre o ranking dos serviços
+
+### Principais descobertas
+
+O serviço durante o voo apresentou a maior média de avaliação (3,64), seguido pela gestão de bagagens (3,63) e pelo conforto dos assentos (3,44).
+
+O Wi-Fi a bordo apresentou a menor média (2,73), seguido pela alimentação e bebidas (3,20) e pela limpeza (3,29).
+
+### Análise complementar das avaliações iguais a zero
+
+O Wi-Fi apresentou 3.916 avaliações iguais a zero, aproximadamente 3,02% dos registros.
+
+Ao desconsiderar os zeros, sua média passou de 2,73 para 2,81, permanecendo como o serviço com a menor avaliação média.
+
+O espaço para as pernas apresentou uma alteração de 3,35 para 3,37, enquanto alimentação e bebidas passou de 3,20 para 3,21.
+
+A exclusão dos zeros não modificou a composição dos três melhores e dos três piores serviços.
+
+### Recomendações de negócio
+
+- Priorizar a investigação da qualidade do Wi-Fi a bordo.
+- Investigar oportunidades de melhoria na alimentação e na limpeza.
+- Preservar e monitorar a qualidade dos serviços mais bem avaliados.
+- Investigar a relação entre as avaliações dos serviços e a satisfação geral dos passageiros.
+
+### Limitações
+
+O significado das avaliações iguais a zero não foi confirmado. Por esse motivo, elas foram mantidas no ranking principal.
+
+O ranking representa médias descritivas e não comprova uma relação causal entre a qualidade dos serviços e a satisfação dos passageiros.
