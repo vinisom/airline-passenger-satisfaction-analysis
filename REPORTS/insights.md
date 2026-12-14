@@ -443,3 +443,23 @@ A análise é descritiva e não estabelece relações de causa e efeito.
 As avaliações iguais a zero foram mantidas, pois seu significado ainda não foi confirmado.
 
 O ranking representa posições relativas dentro de cada classe e não determina, isoladamente, a prioridade de investimento ou o impacto financeiro de cada serviço.
+
+## 11. Relação entre atrasos e satisfação dos passageiros
+
+### Principais descobertas
+
+- Passageiros sem atraso apresentam a maior taxa de satisfação (47,41%).
+- Passageiros com atraso crítico apresentam a menor taxa de satisfação (35,57%).
+- Existe uma diferença de 11,84 pontos percentuais entre essas duas categorias.
+- A satisfação tende a diminuir conforme a gravidade do atraso aumenta, embora essa redução não seja uniforme.
+- Mesmo entre passageiros sem atraso, 52,59% estão neutros ou insatisfeitos, indicando que outros fatores também devem ser investigados.
+
+### Recomendação de negócio
+
+Investigar oportunidades de redução dos atrasos e melhorar a experiência dos passageiros durante ocorrências operacionais.
+
+Recomenda-se também analisar conjuntamente os atrasos, as classes de viagem e a qualidade dos serviços oferecidos.
+
+### Limitação da análise
+
+Os resultados demonstram uma associação descritiva entre atrasos e satisfação, mas não estabelecem uma relação de causalidade.

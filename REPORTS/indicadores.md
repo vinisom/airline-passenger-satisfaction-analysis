@@ -543,3 +543,31 @@ Identificar os três serviços com as menores médias de avaliação em cada cla
 ### Arquivo SQL
 
 `SQL/10_ranking_servicos_por_classe.sql`
+
+## 11. Taxa de satisfação por faixa de atraso
+
+**Objetivo:** identificar a relação entre o atraso na chegada e a satisfação dos passageiros.
+
+| Faixa de atraso | Passageiros | Satisfeitos | Neutros ou insatisfeitos | Taxa de satisfação |
+|---|---:|---:|---:|---:|
+| Sem atraso | 72.753 | 34.490 | 38.263 | 47,41% |
+| Atraso leve | 27.176 | 11.194 | 15.982 | 41,19% |
+| Atraso moderado | 11.183 | 3.997 | 7.186 | 35,74% |
+| Atraso elevado | 9.287 | 3.348 | 5.939 | 36,05% |
+| Atraso crítico | 9.088 | 3.233 | 5.855 | 35,57% |
+
+### Indicadores complementares
+
+- Total de passageiros analisados: 129.487.
+- Registros com atraso desconhecido: 393 (0,30%).
+- Atraso médio: 15,09 minutos.
+- Maior atraso registrado: 1.584 minutos.
+- Diferença de satisfação entre passageiros sem atraso e com atraso crítico: 11,84 pontos percentuais.
+
+### Metodologia
+
+Os passageiros foram classificados em cinco faixas de atraso utilizando CASE WHEN. Os registros com atraso desconhecido foram preservados no banco, mas excluídos do cálculo das taxas por faixa.
+
+As faixas de atraso foram definidas para fins analíticos deste projeto.
+
+**Arquivo SQL:** `SQL/11_atrasos_e_satisfacao.sql`
