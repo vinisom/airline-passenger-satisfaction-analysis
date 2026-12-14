@@ -462,3 +462,39 @@ As categorias Ruim, Regular e Bom representam uma classificação analítica pro
 
 **Arquivo SQL:** SQL/08_ranking_servicos.sql
 
+## Demanda 009 — Relação entre serviços e satisfação dos passageiros
+
+### Objetivo
+
+Identificar os serviços que apresentam as maiores diferenças entre as médias de avaliação dos passageiros satisfeitos e dos passageiros neutros ou insatisfeitos.
+
+### Base analisada
+
+- Total de passageiros: 129.880
+- Passageiros satisfeitos: 56.428
+- Passageiros neutros ou insatisfeitos: 73.452
+- Total de serviços analisados: 10
+
+### Indicadores
+
+| Ranking | Serviço | Média satisfeitos | Média neutros ou insatisfeitos | Diferença |
+|---|---|---|---|---|
+| 1 | Entretenimento a bordo | 3,96 | 2,89 | 1,07 |
+| 2 | Conforto dos assentos | 3,97 | 3,04 | 0,93 |
+| 3 | Atendimento a bordo | 3,86 | 3,02 | 0,84 |
+
+### Metodologia
+
+- Agregação condicional utilizando AVG() e CASE WHEN.
+- Consolidação dos dez serviços utilizando UNION ALL.
+- Organização da consulta em três CTEs.
+- Cálculo da diferença entre as médias dos grupos.
+- Classificação utilizando ROW_NUMBER().
+- Desempate pelo nome do serviço.
+- Seleção dos três primeiros colocados.
+- Arredondamento realizado somente na apresentação final.
+- Manutenção das avaliações iguais a zero.
+
+### Arquivo SQL
+
+`SQL/09_servicos_por_satisfacao.sql`

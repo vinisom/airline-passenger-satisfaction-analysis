@@ -380,3 +380,32 @@ A exclusão dos zeros não modificou a composição dos três melhores e dos tr�
 O significado das avaliações iguais a zero não foi confirmado. Por esse motivo, elas foram mantidas no ranking principal.
 
 O ranking representa médias descritivas e não comprova uma relação causal entre a qualidade dos serviços e a satisfação dos passageiros.
+
+## Demanda 009 — Relação entre serviços e satisfação dos passageiros
+
+### Principais insights
+
+O entretenimento a bordo apresentou a maior diferença entre as médias de avaliação dos passageiros satisfeitos e dos passageiros neutros ou insatisfeitos, com uma diferença de 1,07 ponto.
+
+O conforto dos assentos ocupou a segunda posição, apresentando uma diferença de 0,93 ponto.
+
+O atendimento a bordo ocupou a terceira posição, com uma diferença de 0,84 ponto.
+
+Todos os dez serviços analisados apresentaram médias superiores entre os passageiros satisfeitos.
+
+Embora o Wi-Fi a bordo tenha apresentado a menor média geral na análise anterior, ocupou a sexta posição no ranking de diferenças entre os grupos, com aproximadamente 0,76 ponto.
+
+Esse resultado demonstra que os serviços com as menores avaliações gerais não são necessariamente aqueles com as maiores diferenças de avaliação entre os grupos de satisfação.
+
+### Recomendações de negócio
+
+- Investigar a experiência dos passageiros com o entretenimento a bordo.
+- Avaliar oportunidades de melhoria no conforto dos assentos.
+- Investigar a qualidade do atendimento a bordo.
+- Complementar a análise com segmentações por classe e perfil dos passageiros.
+
+### Limitações
+
+A análise é descritiva e identifica diferenças de avaliação entre os grupos, não sendo suficiente para estabelecer relações de causa e efeito.
+
+As avaliações iguais a zero foram mantidas, pois seu significado ainda não foi confirmado.
