@@ -409,3 +409,37 @@ Esse resultado demonstra que os serviços com as menores avaliações gerais nã
 A análise é descritiva e identifica diferenças de avaliação entre os grupos, não sendo suficiente para estabelecer relações de causa e efeito.
 
 As avaliações iguais a zero foram mantidas, pois seu significado ainda não foi confirmado.
+
+## Demanda 010 — Ranking de serviços por classe de viagem
+
+### Principais insights
+
+O Wi-Fi a bordo apresentou a menor média de avaliação nas três classes de viagem, indicando uma oportunidade de investigação transversal à companhia aérea.
+
+A classe Eco apresentou a menor avaliação média do Wi-Fi, com 2,67 pontos, seguida pela Eco Plus, com 2,76, e Business, com 2,78.
+
+Na classe Business, alimentação e bebidas e limpeza completaram o ranking dos três serviços com as menores avaliações.
+
+Na classe Eco, espaço para as pernas e alimentação e bebidas foram os outros serviços com as menores médias.
+
+Na classe Eco Plus, atendimento no check-in e atendimento a bordo completaram o ranking.
+
+A alimentação e bebidas apareceu entre os três serviços com menores avaliações em duas das três classes.
+
+Os resultados indicam que, além de oportunidades de investigação comuns às classes, existem necessidades específicas em cada segmento de passageiros.
+
+### Recomendações de negócio
+
+- Investigar a qualidade e a disponibilidade do Wi-Fi a bordo em todas as classes.
+- Avaliar a alimentação e bebidas nas classes Business e Eco.
+- Investigar a percepção do espaço para as pernas na classe Eco.
+- Avaliar os processos de atendimento no check-in e a bordo na classe Eco Plus.
+- Investigar a percepção de limpeza na classe Business.
+
+### Limitações
+
+A análise é descritiva e não estabelece relações de causa e efeito.
+
+As avaliações iguais a zero foram mantidas, pois seu significado ainda não foi confirmado.
+
+O ranking representa posições relativas dentro de cada classe e não determina, isoladamente, a prioridade de investimento ou o impacto financeiro de cada serviço.

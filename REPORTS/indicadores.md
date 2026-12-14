@@ -498,3 +498,48 @@ Identificar os serviços que apresentam as maiores diferenças entre as médias 
 ### Arquivo SQL
 
 `SQL/09_servicos_por_satisfacao.sql`
+
+## Demanda 010 — Ranking de serviços por classe de viagem
+
+### Objetivo
+
+Identificar os três serviços com as menores médias de avaliação em cada classe de viagem.
+
+### Base analisada
+
+- Total de passageiros: 129.880
+- Total de classes: 3
+- Total de serviços analisados: 10
+- Total de combinações entre serviços e classes: 30
+- Total de registros no resultado final: 9
+
+### Indicadores
+
+| Classe | Serviço | Média | Ranking |
+|---|---|---:|---:|
+| Business | Wi-Fi a bordo | 2,78 | 1 |
+| Business | Alimentação e bebidas | 3,33 | 2 |
+| Business | Limpeza | 3,48 | 3 |
+| Eco | Wi-Fi a bordo | 2,67 | 1 |
+| Eco | Espaço para as pernas | 3,08 | 2 |
+| Eco | Alimentação e bebidas | 3,09 | 3 |
+| Eco Plus | Wi-Fi a bordo | 2,76 | 1 |
+| Eco Plus | Atendimento no check-in | 3,01 | 2 |
+| Eco Plus | Atendimento a bordo | 3,04 | 3 |
+
+### Metodologia
+
+- Cálculo das médias utilizando AVG().
+- Agrupamento dos registros por classe utilizando GROUP BY.
+- Consolidação dos dez serviços utilizando UNION ALL.
+- Organização da consulta em duas CTEs.
+- Construção de rankings independentes utilizando ROW_NUMBER() e PARTITION BY.
+- Ordenação crescente das médias.
+- Desempate pelo nome do serviço em ordem decrescente.
+- Seleção dos três primeiros colocados de cada classe.
+- Arredondamento realizado somente na apresentação final.
+- Manutenção das avaliações iguais a zero.
+
+### Arquivo SQL
+
+`SQL/10_ranking_servicos_por_classe.sql`
