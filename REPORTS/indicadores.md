@@ -627,3 +627,52 @@ As faixas de distância foram definidas para fins exploratórios do projeto e n�
 A categoria de insatisfação inclui passageiros neutros, conforme a classificação original do dataset.
 
 **Arquivo SQL:** `SQL/12_distancia_e_satisfacao.sql`
+
+## Demanda 013 — Satisfação por faixa etária e classe
+
+### Objetivo
+
+Avaliar a satisfação dos passageiros considerando simultaneamente a faixa etária e a classe de viagem, identificando os perfis com maiores e menores taxas de satisfação.
+
+### Indicadores gerais
+
+- Total de passageiros analisados: 129.880
+- Idade mínima: 7 anos
+- Idade máxima: 85 anos
+- Idade média: 39,43 anos
+- Valores ausentes de idade: 0
+- Faixas etárias: 6
+- Classes de viagem: 3
+- Combinações analisadas: 18
+
+### Taxa de satisfação por faixa etária e classe
+
+| Faixa etária | Business | Eco | Eco Plus |
+|---|---:|---:|---:|
+| Crianças | 32,08% | 10,66% | 9,17% |
+| Adolescentes | 45,95% | 13,22% | 15,91% |
+| Jovens Adultos | 60,73% | 17,86% | 23,50% |
+| Adultos | 67,45% | 21,58% | 29,55% |
+| Adultos de meia-idade | 80,51% | 22,75% | 29,14% |
+| Idosos | 53,47% | 14,05% | 17,52% |
+
+### Melhores e piores resultados por classe
+
+| Classe | Maior satisfação | Taxa | Menor satisfação | Taxa |
+|---|---|---:|---|---:|
+| Business | Adultos de meia-idade | 80,51% | Crianças | 32,08% |
+| Eco | Adultos de meia-idade | 22,75% | Crianças | 10,66% |
+| Eco Plus | Adultos | 29,55% | Crianças | 9,17% |
+
+### Metodologia
+
+- Classificação etária utilizando CASE WHEN, com intervalos definidos para fins exploratórios.
+- Encadeamento de três CTEs para classificação, agregação e cálculo dos indicadores.
+- Agrupamento multidimensional por classe e faixa etária.
+- Contagens condicionais de passageiros satisfeitos e neutros ou insatisfeitos.
+- Cálculo das taxas percentuais de satisfação.
+- Ranking independente por classe utilizando ROW_NUMBER() e PARTITION BY.
+
+A análise é descritiva e não estabelece relações de causalidade entre idade, classe de viagem e satisfação.
+
+**Arquivo SQL:** `SQL/13_faixa_etaria_e_satisfacao.sql`

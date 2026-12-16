@@ -500,3 +500,46 @@ A distância do voo apresenta associação com a satisfação dos passageiros. A
 Entretanto, os resultados são descritivos e não permitem estabelecer uma relação de causalidade. Análises complementares são necessárias para identificar possíveis fatores explicativos.
 
 As faixas utilizadas foram definidas para fins exploratórios, e a unidade de medida da distância ainda não foi confirmada.
+
+## Demanda 013 — Insights sobre faixa etária e satisfação
+
+### 1. A classe Business apresenta maior satisfação em todas as faixas etárias
+
+A classe Business registrou taxas de satisfação superiores às classes Eco e Eco Plus em todas as faixas etárias analisadas.
+
+Esse resultado indica uma associação entre a classe de viagem e a satisfação dos passageiros, independentemente da faixa etária considerada na comparação descritiva.
+
+### 2. Adultos de meia-idade apresentam elevados níveis relativos de satisfação
+
+Os passageiros entre 45 e 59 anos lideraram os rankings de satisfação nas classes Business e Eco, com taxas de 80,51% e 22,75%, respectivamente.
+
+Na classe Eco Plus, os adultos entre 30 e 44 anos ocuparam a primeira posição, com 29,55% de satisfação.
+
+### 3. Crianças apresentam as menores taxas de satisfação
+
+A faixa etária de crianças ocupou a última posição do ranking nas três classes:
+
+- Business: 32,08%.
+- Eco: 10,66%.
+- Eco Plus: 9,17%.
+
+Esse padrão representa uma oportunidade para investigar a experiência de viagem dos passageiros mais jovens e das famílias.
+
+### 4. Diferença expressiva entre os perfis analisados
+
+A maior taxa de satisfação foi registrada entre adultos de meia-idade da classe Business (80,51%), enquanto a menor foi observada entre crianças da classe Eco Plus (9,17%).
+
+A diferença entre esses dois perfis corresponde a 71,34 pontos percentuais.
+
+### 5. Oportunidades de investigação
+
+- Investigar os serviços mais associados à satisfação em cada faixa etária.
+- Avaliar a experiência de passageiros jovens e famílias.
+- Identificar possíveis fatores relacionados à baixa satisfação nas classes Eco e Eco Plus.
+- Analisar conjuntamente idade, classe, motivo da viagem e avaliações dos serviços.
+
+### Limitações da análise
+
+Os resultados representam associações descritivas e não permitem estabelecer relações de causalidade.
+
+As faixas etárias foram definidas para fins exploratórios. Também é necessário considerar as diferenças no tamanho dos grupos e investigar possíveis fatores de confusão antes de recomendar intervenções específicas.
