@@ -676,3 +676,51 @@ Avaliar a satisfação dos passageiros considerando simultaneamente a faixa etá
 A análise é descritiva e não estabelece relações de causalidade entre idade, classe de viagem e satisfação.
 
 **Arquivo SQL:** `SQL/13_faixa_etaria_e_satisfacao.sql`
+
+## Demanda 014 — Satisfação por fidelidade e tipo de viagem
+
+### Objetivo
+
+Analisar a satisfação dos passageiros considerando a fidelidade do cliente e o tipo de viagem, identificando os perfis com maiores e menores taxas de satisfação.
+
+### Indicadores gerais
+
+| Indicador | Resultado |
+|---|---:|
+| Total de passageiros | 129.880 |
+| Clientes fiéis | 106.100 |
+| Clientes não fiéis | 23.780 |
+| Viagens de negócios | 89.693 |
+| Viagens pessoais | 40.187 |
+| Valores ausentes em customer_type | 0 |
+| Valores ausentes em type_of_travel | 0 |
+
+### Satisfação por perfil
+
+| Tipo de viagem | Perfil | Passageiros | Satisfeitos | Neutros ou insatisfeitos | Taxa de satisfação | Ranking |
+|---|---|---:|---:|---:|---:|---:|
+| Business | Fiel | 66.114 | 46.688 | 19.426 | 70,62% | 1 |
+| Business | Não fiel | 23.579 | 5.668 | 17.911 | 24,04% | 2 |
+| Personal | Não fiel | 201 | 32 | 169 | 15,92% | 1 |
+| Personal | Fiel | 39.986 | 4.040 | 35.946 | 10,10% | 2 |
+
+### Diferença de satisfação por fidelidade
+
+| Tipo de viagem | Taxa dos fiéis | Taxa dos não fiéis | Diferença (p.p.) |
+|---|---:|---:|---:|
+| Business | 70,62% | 24,04% | +46,58 |
+| Personal | 10,10% | 15,92% | -5,82 |
+
+A diferença foi calculada subtraindo a taxa de satisfação dos clientes não fiéis da taxa dos clientes fiéis, utilizando as taxas arredondadas para duas casas decimais.
+
+### Técnicas SQL utilizadas
+
+- CTEs encadeadas.
+- Agrupamento multidimensional.
+- Contagens condicionais com CASE WHEN.
+- Cálculo de taxas e pontos percentuais.
+- ROW_NUMBER() e LAG().
+- Agregação condicional com MAX() e CASE WHEN.
+- Window Functions com PARTITION BY.
+
+**Arquivo SQL:** `SQL/14_fidelidade_e_tipo_de_viagem.sql`

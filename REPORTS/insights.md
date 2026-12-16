@@ -543,3 +543,40 @@ A diferença entre esses dois perfis corresponde a 71,34 pontos percentuais.
 Os resultados representam associações descritivas e não permitem estabelecer relações de causalidade.
 
 As faixas etárias foram definidas para fins exploratórios. Também é necessário considerar as diferenças no tamanho dos grupos e investigar possíveis fatores de confusão antes de recomendar intervenções específicas.
+
+## Demanda 014 — Fidelidade e tipo de viagem
+
+### Insight 1 — Maior satisfação entre clientes fiéis em viagens de negócios
+
+Os clientes fiéis que realizam viagens de negócios apresentaram a maior taxa de satisfação entre os perfis analisados, atingindo 70,62%.
+
+Em comparação, os clientes não fiéis desse mesmo tipo de viagem apresentaram uma taxa de 24,04%, representando uma diferença de 46,58 pontos percentuais.
+
+### Insight 2 — Baixa satisfação em viagens pessoais
+
+Os dois perfis de clientes que realizam viagens pessoais apresentaram baixas taxas de satisfação:
+
+- Clientes fiéis: 10,10%.
+- Clientes não fiéis: 15,92%.
+
+Nesse segmento, os clientes fiéis apresentaram uma taxa de satisfação 5,82 pontos percentuais inferior à dos clientes não fiéis.
+
+### Insight 3 — Diferenças entre os perfis de passageiros
+
+A associação entre fidelidade e satisfação não apresenta o mesmo comportamento nos dois tipos de viagem.
+
+Enquanto os clientes fiéis apresentam maior satisfação nas viagens de negócios, o comportamento observado é inverso nas viagens pessoais.
+
+### Limitações da análise
+
+O grupo de clientes não fiéis em viagens pessoais possui apenas 201 registros, enquanto o grupo de clientes fiéis possui 39.986 registros.
+
+Essa diferença no tamanho dos grupos exige cautela na interpretação dos resultados.
+
+A análise é descritiva e não permite estabelecer uma relação causal entre fidelidade, tipo de viagem e satisfação. Outras variáveis, como classe de viagem e qualidade dos serviços, podem contribuir para as diferenças observadas.
+
+### Recomendações
+
+- Investigar os fatores associados à baixa satisfação nas viagens pessoais.
+- Avaliar os serviços oferecidos aos clientes não fiéis em viagens de negócios.
+- Analisar conjuntamente fidelidade, tipo de viagem e classe para identificar possíveis fatores associados à satisfação.
