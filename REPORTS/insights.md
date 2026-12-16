@@ -463,3 +463,40 @@ Recomenda-se também analisar conjuntamente os atrasos, as classes de viagem e a
 ### Limitação da análise
 
 Os resultados demonstram uma associação descritiva entre atrasos e satisfação, mas não estabelecem uma relação de causalidade.
+
+## Demanda 012 — Relação entre distância do voo e satisfação dos passageiros
+
+### Principais insights
+
+**1. Voos de maior distância apresentam maiores taxas de satisfação**
+
+A faixa Muito Longa apresentou a maior taxa de satisfação (77,35%), seguida pela faixa Longa (64,96%) e pela faixa Média (46,09%).
+
+Os resultados indicam uma associação positiva entre maiores distâncias e satisfação dos passageiros, embora essa relação não seja estritamente crescente em todas as faixas.
+
+**2. Voos de curta distância apresentam menores taxas de satisfação**
+
+A faixa Curta apresentou a menor taxa de satisfação (32,49%), seguida pela faixa Muito Curta (33,56%).
+
+A diferença entre a maior e a menor taxa de satisfação foi de 44,86 pontos percentuais.
+
+**3. Concentração de passageiros nas faixas de menor distância**
+
+As faixas Muito Curta e Curta concentram 75.103 passageiros, representando aproximadamente 57,82% da base analisada.
+
+Além de concentrarem a maior parte dos passageiros, essas categorias apresentam as menores taxas de satisfação.
+
+### Recomendações de negócio
+
+- Priorizar a investigação dos fatores associados à baixa satisfação nos voos de menor distância.
+- Avaliar a satisfação por distância considerando também a classe de viagem.
+- Investigar a influência dos serviços oferecidos, do tipo de viagem e dos atrasos sobre a satisfação.
+- Identificar características dos voos de maior distância que possam contribuir para uma melhor experiência dos passageiros.
+
+### Conclusão
+
+A distância do voo apresenta associação com a satisfação dos passageiros. As faixas de maior distância registraram melhores indicadores, enquanto as faixas de menor distância concentraram maior volume de passageiros e menores taxas de satisfação.
+
+Entretanto, os resultados são descritivos e não permitem estabelecer uma relação de causalidade. Análises complementares são necessárias para identificar possíveis fatores explicativos.
+
+As faixas utilizadas foram definidas para fins exploratórios, e a unidade de medida da distância ainda não foi confirmada.

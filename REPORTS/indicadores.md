@@ -571,3 +571,59 @@ Os passageiros foram classificados em cinco faixas de atraso utilizando CASE WHE
 As faixas de atraso foram definidas para fins analíticos deste projeto.
 
 **Arquivo SQL:** `SQL/11_atrasos_e_satisfacao.sql`
+
+## Demanda 012 — Satisfação por faixa de distância do voo
+
+### Objetivo
+
+Avaliar a relação entre a distância do voo e a satisfação dos passageiros, identificando as faixas com maiores e menores taxas de satisfação.
+
+### Qualidade dos dados
+
+| Indicador | Resultado |
+|---|---:|
+| Total de passageiros | 129.880 |
+| Distâncias informadas | 129.880 |
+| Distâncias ausentes | 0 |
+| Percentual de ausentes | 0,00% |
+| Menor distância | 31 |
+| Maior distância | 4.983 |
+| Distância média | 1.190,32 |
+| Distâncias distintas | 3.821 |
+
+### Ranking de satisfação por faixa de distância
+
+| Ranking | Faixa | Passageiros | Satisfeitos | Neutros ou insatisfeitos | Taxa de satisfação | Taxa de insatisfação |
+|---:|---|---:|---:|---:|---:|---:|
+| 1 | Muito Longa | 10.313 | 7.977 | 2.336 | 77,35% | 22,65% |
+| 2 | Longa | 16.554 | 10.753 | 5.801 | 64,96% | 35,04% |
+| 3 | Média | 27.910 | 12.865 | 15.045 | 46,09% | 53,91% |
+| 4 | Muito Curta | 40.276 | 13.517 | 26.759 | 33,56% | 66,44% |
+| 5 | Curta | 34.827 | 11.316 | 23.511 | 32,49% | 67,51% |
+
+### Principais indicadores
+
+- Maior taxa de satisfação: 77,35% — Muito Longa.
+- Menor taxa de satisfação: 32,49% — Curta.
+- Diferença entre a maior e a menor taxa de satisfação: 44,86 pontos percentuais.
+- Maior volume de passageiros: 40.276 — Muito Curta.
+- Total de passageiros satisfeitos: 56.428.
+- Total de passageiros neutros ou insatisfeitos: 73.452.
+
+### Recursos SQL utilizados
+
+- Funções de agregação: `COUNT`, `MIN`, `MAX` e `AVG`.
+- `CASE WHEN` e `BETWEEN`.
+- Agregação condicional.
+- CTEs encadeadas.
+- `GROUP BY` e `ORDER BY`.
+- Cálculo de indicadores percentuais.
+- Window Function: `ROW_NUMBER()`.
+
+### Observações metodológicas
+
+As faixas de distância foram definidas para fins exploratórios do projeto e não representam uma classificação oficial da aviação. A unidade de medida da distância ainda não foi confirmada.
+
+A categoria de insatisfação inclui passageiros neutros, conforme a classificação original do dataset.
+
+**Arquivo SQL:** `SQL/12_distancia_e_satisfacao.sql`
