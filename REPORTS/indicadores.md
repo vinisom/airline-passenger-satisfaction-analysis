@@ -724,3 +724,31 @@ A diferença foi calculada subtraindo a taxa de satisfação dos clientes não f
 - Window Functions com PARTITION BY.
 
 **Arquivo SQL:** `SQL/14_fidelidade_e_tipo_de_viagem.sql`
+
+## Demanda 015 — Satisfação por classe, fidelidade e tipo de viagem
+
+### Indicadores gerais
+
+- Total de passageiros: 129.880.
+- Total de satisfeitos: 56.428.
+- Total de neutros ou insatisfeitos: 73.452.
+- Total de perfis analisados: 12.
+- Combinações de classe e tipo de viagem: 6.
+- Valores ausentes nas variáveis analisadas: 0%.
+
+### Comparação de satisfação por fidelidade
+
+| Classe | Tipo de viagem | Clientes fiéis | Clientes não fiéis | Diferença (p.p.) |
+|---|---|---:|---:|---:|
+| Business | Business travel | 77,96% | 39,73% | +38,23 |
+| Business | Personal Travel | 11,77% | 0,00% | +11,77 |
+| Eco | Business travel | 47,62% | 14,37% | +33,25 |
+| Eco | Personal Travel | 10,16% | 17,39% | -7,23 |
+| Eco Plus | Business travel | 46,40% | 8,01% | +38,39 |
+| Eco Plus | Personal Travel | 8,75% | 0,00% | +8,75 |
+
+### Metodologia
+
+A análise foi desenvolvida utilizando agrupamentos multidimensionais, contagens condicionais, CTEs, funções de janela e agregações condicionais.
+
+A diferença em pontos percentuais foi calculada subtraindo a taxa de satisfação dos clientes não fiéis da taxa dos clientes fiéis, utilizando as taxas arredondadas para duas casas decimais.

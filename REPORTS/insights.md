@@ -580,3 +580,25 @@ A análise é descritiva e não permite estabelecer uma relação causal entre f
 - Investigar os fatores associados à baixa satisfação nas viagens pessoais.
 - Avaliar os serviços oferecidos aos clientes não fiéis em viagens de negócios.
 - Analisar conjuntamente fidelidade, tipo de viagem e classe para identificar possíveis fatores associados à satisfação.
+
+## Demanda 015 — Insights sobre satisfação por perfil
+
+### Principais descobertas
+
+- Os clientes fiéis apresentaram maior satisfação em cinco das seis combinações de classe e tipo de viagem.
+- O perfil Business, Business travel e Loyal Customer apresentou a maior taxa de satisfação, com 77,96%.
+- A maior diferença favorável aos clientes fiéis ocorreu na classe Eco Plus em viagens de negócios, com 38,39 pontos percentuais.
+- Na classe Eco em viagens pessoais, os clientes não fiéis apresentaram satisfação superior à dos clientes fiéis, com uma diferença de 7,23 pontos percentuais.
+- Os clientes não fiéis em viagens pessoais nas classes Business e Eco Plus apresentaram satisfação de 0%.
+
+### Recomendações de negócio
+
+- Investigar os fatores associados à baixa satisfação dos passageiros em viagens pessoais.
+- Avaliar as diferenças de experiência entre clientes fiéis e não fiéis.
+- Investigar os serviços que podem estar associados às diferenças de satisfação entre os perfis.
+
+### Limitações da análise
+
+Alguns grupos apresentam poucos passageiros, especialmente clientes não fiéis em viagens pessoais nas classes Business (13 passageiros) e Eco Plus (4 passageiros).
+
+Esses resultados devem ser interpretados com cautela. A análise identifica associações descritivas, não relações de causalidade.
